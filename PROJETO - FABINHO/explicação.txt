@@ -1,0 +1,12 @@
+Tema Escolhido: Controle de Estoque: 
+
+- Descrição do Sistema: O sistema gerencia o cadastro de produtos de uma loja. Ele permite registrar o nome, a quantidade em estoque e o preço unitário de cada item. O objetivo é facilitar a visualização e manutenção do inventário através do terminal. 
+Aplicação do CRUD: O conceito de CRUD foi aplicado utilizando persistência em arquivo JSON:
+
+- Create (Criar): Adiciona novos produtos à lista e salva no JSON. O ID é gerado automaticamente baseado no tamanho da lista.
+
+- Read (Ler): Permite listar todos os produtos ou buscar um produto específico pelo seu ID.
+
+- Update (Atualizar): Permite alterar o nome, quantidade ou preço de um produto existente buscando pelo ID.
+
+- Delete (Deletar): Remove um produto da lista e atualiza o arquivo JSON.

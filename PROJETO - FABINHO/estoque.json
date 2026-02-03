@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nome": "Teclado Mecânico",
+    "quantidade": 10,
+    "preco": 250.0
+  },
+  {
+    "id": 2,
+    "nome": "Mouse Gamer",
+    "quantidade": 5,
+    "preco": 120.5
+  },
+  {
+    "id": 3,
+    "nome": "fone gamer",
+    "quantidade": 10,
+    "preco": 100.0
+  }
+]
